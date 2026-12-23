@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17120f">
+  <meta name="description" content="A modern restaurant website concept for One Plus Seven Cafe & Restaurant.">
+  <title>One Plus Seven | Cafe & Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#17120f;--panel:#211a16;--cream:#f7f0e7;--muted:#c4b7a9;--gold:#e7a94b;--red:#b94b32;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .topbar{border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;background:rgba(23,18,15,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-family:"Playfair Display",serif;font-size:18px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.19em;font-weight:500}.links{display:flex;gap:28px;color:#e8ded2;font-size:14px}.links a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 21px;background:var(--gold);color:#21170d;font-weight:700;font-size:13px;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:9px 12px;font-size:19px}
+    .hero{min-height:590px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(15,11,9,.97) 0%,rgba(15,11,9,.82) 48%,rgba(15,11,9,.25) 100%),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1900&q=85') center/cover}.hero:after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,var(--bg))}.hero-content{position:relative;z-index:1;padding:90px 0;max-width:650px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}.hero h1{font:800 clamp(48px,8vw,88px)/1.04 "Playfair Display",serif;margin:20px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:490px;color:#e0d4c8;font-size:16px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:11px 20px;font-size:13px;font-weight:600}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .section{padding:88px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font:700 clamp(32px,5vw,48px)/1.15 "Playfair Display",serif;margin:10px 0}.section-head p{color:var(--muted);margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}.feature .icon{font-size:27px}.feature h3{font:700 21px "Playfair Display",serif;margin:14px 0 7px}.feature p{color:var(--muted);font-size:14px;margin:0}
+    .menu-section{background:#211a16}.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.menu-card{display:flex;align-items:center;gap:16px;padding:19px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:15px}.food-icon{width:58px;height:58px;flex:0 0 58px;border-radius:13px;background:#33251b;display:grid;place-items:center;font-size:28px}.menu-card h3{margin:0;font-size:16px}.menu-card p{margin:4px 0 0;color:var(--muted);font-size:12px}.menu-note{text-align:center;color:var(--muted);font-size:12px;margin:24px 0 0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{min-height:390px;border-radius:22px;background:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:18px 18px 0 rgba(231,169,75,.12)}.about h2{font:700 clamp(32px,5vw,48px)/1.15 "Playfair Display",serif;margin:12px 0 18px}.about p{color:var(--muted)}
+    .visit{background:linear-gradient(120deg,#3b2419,#211812);border:1px solid rgba(231,169,75,.25);border-radius:24px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.visit h2{font:700 34px "Playfair Display",serif;margin:7px 0}.visit p{color:#d2c2b1;margin:0}.visit-actions{display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.demo-tag{display:inline-block;border:1px solid rgba(231,169,75,.35);color:var(--gold);padding:5px 9px;border-radius:99px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+    @media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#211a16;padding:20px 5%;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.links.open{display:flex}.nav-cta{display:none}.menu-toggle{display:block}.hero{min-height:570px;background-position:58% center}.features{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:32px}.about-photo{min-height:280px}.visit{padding:28px;display:block}.visit-actions{margin-top:22px}.section{padding:68px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>ONE PLUS SEVEN CAFE & RESTAURANT</span><span>Good food • Good moments</span></div></div>
+  <header><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="brand-mark">7</span><span>ONE PLUS SEVEN<small>CAFE & RESTAURANT</small></span></a>
+    <div class="links" id="navLinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Find Us</a></div>
+    <a class="nav-cta" href="#menu">Explore Menu</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap"><div class="hero-content">
+      <span class="demo-tag">Website concept</span><div class="eyebrow" style="margin-top:22px">A place to enjoy good food</div>
+      <h1>Good Taste.<br><span>Great Moments.</span></h1>
+      <p>Welcome to One Plus Seven Cafe & Restaurant. Discover a relaxed place to enjoy delicious food and memorable moments with your favourite people.</p>
+      <div class="hero-actions"><a class="btn" href="#menu">Discover Our Menu&nbsp; ↗</a><a class="btn-outline" href="#visit">Find Our Location</a></div>
+    </div></div></section>
+    <section class="section"><div class="wrap"><div class="section-head"><div class="eyebrow">The experience</div><h2>Made for Your Moments</h2><p>A welcoming restaurant experience, whether you're catching up with friends or sharing a meal with family.</p></div>
+      <div class="features"><article class="feature"><div class="icon">🍽️</div><h3>Food to Enjoy</h3><p>A menu made for sharing good food and good times.</p></article><article class="feature"><div class="icon">☕</div><h3>Relax & Unwind</h3><p>Take a break, sit back and enjoy your time.</p></article><article class="feature"><div class="icon">✨</div><h3>Moments Together</h3><p>A comfortable spot for everyday get-togethers.</p></article></div>
+    </div></section>
+    <section class="section menu-section" id="menu"><div class="wrap"><div class="section-head"><div class="eyebrow">Something delicious</div><h2>Explore the Menu</h2><p>Take a look at some menu categories. Ask the restaurant for the latest dishes and prices.</p></div>
+      <div class="menu-grid"><article class="menu-card"><div class="food-icon">🍔</div><div><h3>Burgers & Snacks</h3><p>Explore tasty bites and snack favourites.</p></div></article><article class="menu-card"><div class="food-icon">🍕</div><div><h3>Pizza & Fast Food</h3><p>Options for sharing with friends and family.</p></div></article><article class="menu-card"><div class="food-icon">🍝</div><div><h3>Main Course</h3><p>Discover satisfying meal options.</p></div></article><article class="menu-card"><div class="food-icon">🥤</div><div><h3>Drinks & Desserts</h3><p>Something refreshing or sweet to finish.</p></div></article></div>
+      <p class="menu-note">Menu categories shown for demo purposes. Confirm actual dishes, availability and prices with the restaurant before publishing.</p>
+    </div></section>
+    <section class="section" id="about"><div class="wrap about"><div class="about-photo" role="img" aria-label="Restaurant dining table"></div><div><div class="eyebrow">A little about us</div><h2>Your Table Is Waiting</h2><p>At One Plus Seven Cafe & Restaurant, every visit is an opportunity to slow down, enjoy a meal and make a memory.</p><p>This website concept can be personalised with the restaurant's own story, food photographs, confirmed menu and contact details.</p><a class="btn" href="#visit">Plan Your Visit&nbsp; ↗</a></div></div></section>
+    <section class="section" id="visit"><div class="wrap"><div class="visit"><div><div class="eyebrow">Come say hello</div><h2>Find One Plus Seven</h2><p>Check the restaurant's current location and opening hours before visiting.</p></div><div class="visit-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=One+Plus+Seven+Cafe+Restaurant+Kaliakair+Gazipur" target="_blank" rel="noopener noreferrer">Open Google Maps&nbsp; ↗</a></div></div></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> One Plus Seven Cafe & Restaurant</span><span>Website concept by GenXultra Web Studio</span></div></footer>
+  <script>
+    const toggle=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
+    toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
